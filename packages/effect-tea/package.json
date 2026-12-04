@@ -1,0 +1,27 @@
+{
+  "name": "@chefdeparty/effect-tea",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The Elm Architecture on Effect for React and React Native",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "test": "tsc -p . && vitest run",
+    "typecheck": "tsc -p ."
+  },
+  "peerDependencies": {
+    "effect": "^4.2.0",
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.2",
+    "@types/react": "^19.0.2",
+    "effect": "^4.2.0",
+    "jsdom": "^27.4.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

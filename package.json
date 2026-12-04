@@ -11,7 +11,7 @@
     "build:worker": "wrangler deploy --dry-run --outdir=dist/worker",
     "start": "wrangler dev",
     "lint": "eslint src client --ext .ts,.tsx",
-    "test": "vitest run",
+    "test": "vitest run && pnpm --filter @chefdeparty/effect-tea test",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "test:e2e:json": "playwright test --reporter=json",
